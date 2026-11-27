@@ -126,6 +126,7 @@ nav a:hover, nav a[aria-current="page"] { text-decoration: underline; }
 .product-hands .product-visual { background: #d1ebd7; }
 .product-recap .product-visual { background: #d8e9f5; }
 .product-visual img { width: auto; max-height: 28rem; border-radius: 1rem; box-shadow: 0 .8rem 1.65rem #1f483342; }
+.product-recap .recap-preview { width: min(100%, 17.5rem); max-height: none; }
 .product-visual figcaption { font-size: .875rem; color: #364f60; }
 .feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.35rem; }
 .feature-grid article { border-top: 1px solid var(--line); padding-top: .95rem; }
