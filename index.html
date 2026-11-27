@@ -1,195 +1,73 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hands - AI Cooking Assistant</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background: linear-gradient(135deg, #56C596 0%, #3BA676 100%);
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-        }
-        .container {
-            background: white;
-            border-radius: 24px;
-            padding: 48px 40px;
-            max-width: 420px;
-            width: 100%;
-            text-align: center;
-            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
-        }
-        .logo {
-            width: 120px;
-            height: auto;
-            margin-bottom: 24px;
-        }
-        h1 {
-            color: #1a1a1a;
-            font-size: 32px;
-            margin-bottom: 12px;
-        }
-        .tagline {
-            color: #666;
-            font-size: 18px;
-            line-height: 1.5;
-            margin-bottom: 32px;
-        }
-        .store-buttons {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 12px;
-        }
-        .store-btn {
-            display: inline-block;
-            transition: transform 0.2s, opacity 0.2s;
-        }
-        .store-btn:hover {
-            transform: translateY(-2px);
-            opacity: 0.9;
-        }
-        .store-btn img {
-            height: 44px;
-            width: auto;
-        }
-        .features {
-            margin-top: 32px;
-            text-align: left;
-        }
-        .feature {
-            display: flex;
-            align-items: center;
-            padding: 12px 0;
-            border-bottom: 1px solid #eee;
-        }
-        .feature:last-child {
-            border-bottom: none;
-        }
-        .feature-icon {
-            font-size: 24px;
-            margin-right: 16px;
-        }
-        .feature-text {
-            color: #444;
-            font-size: 15px;
-        }
-        /* Top-left menu */
-        .site-menu {
-            position: fixed;
-            top: 16px;
-            left: 16px;
-            z-index: 100;
-            display: flex;
-            align-items: center;
-            gap: 16px;
-        }
-        .site-menu .menu-trigger {
-            background: none;
-            border: none;
-            font-family: inherit;
-            font-size: 15px;
-            color: #1a1a1a;
-            cursor: pointer;
-            padding: 8px 0;
-            display: flex;
-            align-items: center;
-            gap: 4px;
-        }
-        .site-menu .menu-trigger:hover {
-            color: #3BA676;
-        }
-        .site-menu .dropdown {
-            position: relative;
-        }
-        .site-menu .dropdown-content {
-            display: none;
-            position: absolute;
-            top: 100%;
-            left: 0;
-            margin-top: 4px;
-            background: white;
-            border-radius: 12px;
-            box-shadow: 0 8px 24px rgba(0,0,0,0.12);
-            min-width: 180px;
-            padding: 8px 0;
-        }
-        .site-menu .dropdown:hover .dropdown-content {
-            display: block;
-        }
-        .site-menu .dropdown-content a {
-            display: block;
-            padding: 10px 16px;
-            color: #1a1a1a;
-            text-decoration: none;
-            font-size: 15px;
-        }
-        .site-menu .dropdown-content a:hover {
-            background: #f0f9f5;
-            color: #3BA676;
-        }
-        .site-menu .privacy-link {
-            color: #1a1a1a;
-            font-size: 15px;
-            text-decoration: none;
-            padding: 8px 0;
-        }
-        .site-menu .privacy-link:hover {
-            color: #3BA676;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Hands! AI Chef and Club Recap, two apps from Izzy Appz.">
+  <meta name="theme-color" content="#f5f8f5">
+  <link rel="canonical" href="https://www.izzyappz.com/">
+  <link rel="stylesheet" href="/assets/site.css">
+  <title>Izzy Appz | Independent App Studio</title>
 </head>
 <body>
-    <nav class="site-menu">
-        <div class="dropdown">
-            <button class="menu-trigger" type="button" aria-haspopup="true" aria-expanded="false">Our Apps ▾</button>
-            <div class="dropdown-content">
-                <a href="https://www.izzyappz.com/hands">Hands! AI Chef</a>
-            </div>
-        </div>
-        <a href="https://www.izzyappz.com/hands_privacy" class="privacy-link">Privacy Policy</a>
-    </nav>
-    <div class="container">
-        <img src="green_logo_outline_transparent.png" alt="Hands AI Chef Logo" class="logo">
-        <h1>Hands! AI Chef</h1>
-        <p class="tagline">Your voice-controlled, AI-powered cooking assistant. Never touch your phone while cooking again!</p>
-        
-        <div class="store-buttons">
-            <a href="https://apps.apple.com/us/app/hands-ai-chef/id6751565207" class="store-btn" target="_blank" rel="noopener">
-                <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
-            </a>
-            <a href="https://play.google.com/store/apps/details?id=com.izzyappz.hands" class="store-btn" target="_blank" rel="noopener">
-                <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play">
-            </a>
-        </div>
-        
-        <div class="features">
-            <div class="feature">
-                <span class="feature-icon">👨‍🍳</span>
-                <span class="feature-text">AI Chef guides you step-by-step</span>
-            </div>
-            <div class="feature">
-                <span class="feature-icon">🎤</span>
-                <span class="feature-text">Voice control - no touching your phone while cooking</span>
-            </div>
-            <div class="feature">
-                <span class="feature-icon">📸</span>
-                <span class="feature-text">Simply upload recipes from screenshots</span>
-            </div>
-            <div class="feature">
-                <span class="feature-icon">📚</span>
-                <span class="feature-text">Organize recipes in custom cookbooks</span>
-            </div>
-        </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Izzy Appz home"><span class="brand-mark" aria-hidden="true">ia<span>.</span></span>Izzy Appz</a>
+      <nav aria-label="Main navigation">
+        <a href="/#apps">Apps</a>
+        <a href="/hands/">Hands! AI Chef</a>
+        <a href="/club-recap/">Club Recap</a>
+      </nav>
     </div>
+  </header>
+  <main id="main">
+    <section class="wrap studio-hero" aria-labelledby="studio-title">
+      <div class="hero-copy">
+        <h1 id="studio-title">Apps for<br>everyday life<span>.</span></h1>
+        <p>Izzy Appz is an independent app studio. Cook hands-free with Hands! AI Chef or see what your Costco trips add up to with Club Recap.</p>
+        <a class="button button-light" href="#apps">Explore our apps</a>
+      </div>
+      <div class="studio-art" aria-hidden="true">
+        <div class="art-orbit"></div>
+        <div class="art-tile art-hands"><img src="/assets/hands-icon.png" alt="" width="256" height="256"></div>
+        <div class="art-tile art-recap"><img src="/assets/club-recap-icon.png" alt="" width="256" height="256"></div>
+      </div>
+    </section>
+
+    <section class="wrap apps-section" id="apps" aria-labelledby="apps-title">
+      <h2 id="apps-title">Our apps</h2>
+      <div class="app-grid">
+        <article class="app-card app-hands">
+          <div class="card-top">
+            <img class="app-icon" src="/assets/hands-icon.png" width="60" height="60" alt="">
+            <p class="availability">Available on iOS and Android</p>
+          </div>
+          <h3>Hands! AI Chef</h3>
+          <p>Get step-by-step recipe guidance by voice and keep cooking with both hands.</p>
+          <a class="button button-outline" href="/hands/">Explore Hands! AI Chef</a>
+        </article>
+        <article class="app-card app-recap">
+          <div class="card-top">
+            <img class="app-icon" src="/assets/club-recap-icon.png" width="60" height="60" alt="">
+            <p class="availability">In testing</p>
+          </div>
+          <h3>Club Recap</h3>
+          <p>See your most-bought Costco finds, share a seasonal recap, and send a friend a challenge.</p>
+          <a class="button button-outline" href="/club-recap/">Explore Club Recap</a>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© Izzy Appz LLC</span>
+      <nav aria-label="Footer">
+        <a href="/hands_support.html">Hands! support</a>
+        <a href="/hands_privacy.html">Hands! privacy</a>
+        <a href="https://clubrecap.izzyappz.com/privacy">Club Recap privacy</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
