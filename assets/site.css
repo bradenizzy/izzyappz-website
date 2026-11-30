@@ -152,3 +152,11 @@ nav a:hover, nav a[aria-current="page"] { text-decoration: underline; }
   .app-grid, .feature-grid { grid-template-columns: 1fr; }
   .studio-hero, .product-hero { margin-top: 1rem; border-radius: 1rem; }
 }
+
+.support-page { padding-top: clamp(1rem, 3vw, 2rem); }
+.support-contact {
+  border: 1px solid var(--line);
+  border-radius: clamp(1rem, 3vw, 1.75rem);
+}
+.support-contact p { max-width: 42rem; }
+.support-contact a { font-weight: 700; }
