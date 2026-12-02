@@ -72,7 +72,6 @@
   letter-spacing: -.07em;
   line-height: 1;
 }
-.prize-card span:last-child { grid-column: 1 / -1; }
 .giveaway-section {
   margin-top: clamp(2.25rem, 5vw, 4rem);
 }
